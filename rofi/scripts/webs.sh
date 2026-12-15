@@ -206,16 +206,19 @@ if [ -n "$selection" ]; then
 
         brave-browser --new-window --app="$selection" &
 
-    # 3. BUSQUEDA AUTOMATICA EN GOOGLE --app
+    # 3. BUSQUEDA AUTOMATICA EN GOOGLE
     else
 
-        query=$(python3 -c \
-            'import sys, urllib.parse; print(urllib.parse.quote_plus(sys.argv[1]))' \
-            "$selection")
+        query=$(python3 -c '
+import sys
+from urllib.parse import urlencode
+print(urlencode({"q": sys.argv[1]}))
+' "$selection")
 
-        search_url="https://www.google.com/search?q=$query"
+        search_url="https://www.google.com/search?$query"
 
         brave-browser --new-window --app="$search_url" &
+
     fi
 
 fi
