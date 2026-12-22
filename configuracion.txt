@@ -4,9 +4,13 @@
   - para cerrar las ventanas con el alt+shift+e
   - para rofi web con alt+m
   - para rofi sites con alt+shfit+i
-  - para rofi launcher con alt+space
-  - para brave browser con alt+ñ
-  - para chrome browser con alt+ñ
+  - para whatsapp con super+w  
   - para fzf con super+i
 3. copia la carpeta rofi en el ~/.config 
+4. instala vicinae launcher y copia la config al ~/.config
+  - para brave browser con alt+h
+  - para chrome con alt+l 
+  - para telegram con alt+ñ 
+  - para el volumen up con ctrl+shift+right 
+  - para el volumen down con ctrl+shift+left
 4. restaura los atajos desde la carpata de atajos en esta repo
