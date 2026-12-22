@@ -7,7 +7,7 @@
   - para whatsapp con super+w  
   - para fzf con super+i
 3. copia la carpeta rofi en el ~/.config 
-4. instala vicinae launcher y copia la config al ~/.config
+4. instala vicinae launcher y copia la config al ~/.config, y agerga el start.sh al startup o inicio
   - para brave browser con alt+h
   - para chrome con alt+l 
   - para telegram con alt+ñ 
